@@ -41,6 +41,16 @@
     background-size: cover;
 }
 
+#hero-menu {
+    height: 600px;
+    background-color:var(--bs-light);
+    background-image: url(../images/menu-hero-lg-1x-1921.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
 h1 {
   font-family: "santelia-rough-two", serif;
   color: #B98831;
@@ -55,3 +65,4 @@ body {
     border-top-color: var(--bs-green);
     
 }
+
