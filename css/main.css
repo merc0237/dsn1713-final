@@ -84,3 +84,6 @@ body {
     
 }
 
+.info-links a:hover {
+   color: inherit;
+}

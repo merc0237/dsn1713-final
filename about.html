@@ -18,7 +18,7 @@
  <header class="sticky-top">
         <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
                     <div class="container">
-                        <a class="navbar-brand" href="#">
+                        <a class="navbar-brand" href="index.html">
                         <img src="icons/logo.svg" alt="Di Rienzo Deli Logo" width="150" height="75">
                         </a>
                         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -27,16 +27,16 @@
                         <div class="collapse navbar-collapse" id="navbarNav">
                               <ul class="navbar-nav mx-auto">
                                 <li class="nav-item">
-                                    <a class="nav-link fw-bold" href="#">Home</a>
+                                    <a class="nav-link fw-bold" href="index.html">Home</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link fw-bold" href="#">Menu</a>
+                                    <a class="nav-link fw-bold" href="menu.html">Menu</a>
                                 </li>
                                  <li class="nav-item">
                                     <a class="nav-link active fw-bold" href="#">Catering</a>
                                 </li>
                                  <li class="nav-item">
-                                    <a class="nav-link fw-bold" aria-current="page" href="#">About</a>
+                                    <a class="nav-link fw-bold" aria-current="page" href="about.html">About</a>
                                 </li>
                                  <li class="nav-item">
                                     <a class="nav-link fw-bold" href="#">Contact</a>
@@ -45,7 +45,7 @@
                         </div>
                         <div class="d-flex align-items-center ms-lg-3">
                             <form class="justify-content-start">
-                                <button class="btn btn-outline-success me-2 fw-bold" type="button">Order Now</button>
+                              <a href="menu.html" class="btn btn-outline-success me-2 fw-bold">Order Now</a>
                             </form>
                             <a class="navbar-brand" href="#">
                             <img src="icons/cart.svg" alt="cart" width="30" height="30">
@@ -61,7 +61,7 @@
                     <div class="col-12 col-md-5 bg-primary rounded-4">
                         <div class="bg-primary p-4">
                                 <div class="d-flex flex-column p-4">
-                                <h1 class="text-light">About Us</h1>
+                                <h1>About Us</h1>
                                 <p class="text-light">We’re Ottawa’s iconic, family-run Italian deli and grocery store located in Ottawa’s Little Italy. Famous for our sandwiches, pastas, and sweets, we’ve been serving the community for over 50 years. </p>
                             </div>
                         </div>
@@ -71,8 +71,8 @@
     </section>
 
     <section id="our-story" class="bg-secondary">
-        <div class="container">
-                <div class="row justify-content-center g-5">
+            <div class="container">
+                <div class="row justify-content-center align-items-stretch g-5 p-4">
                     <div class="col-12 col-md-5 bg-primary text-light p-4 rounded-4" data-bs-theme="dark">
                         <div class="d-flex flex-column bg-primary p-4">
                             <h1 class="fw-bold">Our Story</h2>
@@ -81,13 +81,18 @@
                         </div>
                     </div> 
                         <div class="col-12 col-md-5">
-                        <img class="img-fluid w-100 h-100" src="images/home-explore-our-menu-1x-647.webp" alt="chef assembling a prosciutto sandwich">
-                    </div>
+                            <div class="ratio ratio-4x3 h-100 overflow-hidden">
+                                    <img class="w-100 h-100 object-fit-cover" src="images/home-explore-our-menu-1x-647.webp" alt="chef assembling a prosciutto sandwich">
+                            </div>
+                        </div>
                 </div>
             </div>
-
-    </section id="awards" class="bg-primary">
+        </section> 
+    <section id="awards" class="bg-light">
         <div class="container py-4">
+            <div class="p-4">
+            <h2 class="fw-bold text-primary">Awards & Recognitions</h2>
+            </div>
             <div class="row justify-content-center g-4">
                 <div class="col-12 col-md-3">
                     <div class="card bg-secondary rounded-4 h-100">
@@ -146,11 +151,14 @@
                 </div>
             </div>
         </div>
+    </section>
 
     <section class="bg-secondary">
          <div class="container py-4">
+            <div class="p-4">
+                <h2 class="fw-bold text-primary">What Our Customers Say</h2>
+            </div>
              <div class="row justify-content-center g-4">
-
                 <div class="col-12 col-md-4">
                     <div class="card bg-light rounded-4 h-100">
                         <div class="card-body d-flex flex-column">
@@ -160,7 +168,7 @@
                             </div>
                         </div>
                         <div class="d-flex align-items-center gap-2 pb-4 justify-content-start">
-                            <img class="p-4 object-fit-contain" src="images/testimonial-1-1x-302.webp" alt="Trip Advisor profile picture" style="height: 100px">
+                            <img class="p-4 object-fit-contain rounded-circle" src="images/testimonial-1-1x-302.webp" alt="Trip Advisor profile picture" style="height: 100px">
                             <div class="flex-start">
                                 <p class="mb-0">Christopher Wilmott</p>
                                 <p class="mb-0">tripadvisor.ca</p>
@@ -173,7 +181,7 @@
                 <div class="col-12 col-md-4">
                     <div class="card bg-light rounded-4 h-100">
                         <div class="card-body d-flex flex-column">
-                            <img class="card-img-top p-4 object-fit-contain" src="icons/quotation-mark.svg" alt="quotation mark" style="height: 80px">
+                            <img class="card-img-top p-4 object-fit-contain rounded-circle" src="icons/quotation-mark.svg" alt="quotation mark" style="height: 80px">
                             <div>
                             <p class="card-text mt-4">Been buying sandwiches here for 20+ years, this place is an institution. Get: Number 17 with everything and eggplant, Dijon mustard. Please.</p>
                             </div>
@@ -191,7 +199,7 @@
                 <div class="col-12 col-md-4">
                     <div class="card bg-light rounded-4 h-100">
                         <div class="card-body d-flex flex-column">
-                            <img class="card-img-top p-4 object-fit-contain" src="icons/quotation-mark.svg" alt="quotation mark" style="height: 80px">
+                            <img class="card-img-top p-4 object-fit-contain rounded-circle" src="icons/quotation-mark.svg" alt="quotation mark" style="height: 80px">
                             <div>
                             <p class="card-text mt-4"> A must place to visit for their very very very famous sandwiches. We went at 11h00 and by noon, there was a line up for the sandwiches.</p>
                             </div>
@@ -207,8 +215,48 @@
                 </div>
              </div>
          </div>
-
     </section>
 </main>
+
+    <footer class="py-5 bg-primary text-light" data-bs-theme="dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-6 col-md-3 mb-3"> 
+                    <h4 class="fw-bold fs-5">QUICK LINKS</h4>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">Home</li>
+                        <li class="nav-item mb-2">Menu</li>
+                        <li class="nav-item mb-2">Catering</li>
+                        <li class="nav-item mb-2">About</li>
+                        <li class="nav-item mb-2">Contact</li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-5 mb-3"> 
+                    <h4 class="fw-bold fs-5">CONTACT US</h4>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2">111 Beach Street, Ottawa, ON K1S 4P1</li>
+                        <li class="nav-item mb-2">(613) 792-4037</li>
+                        <li class="nav-item mb-2">dirienzo.ca</li>
+                        <li class="nav-item mb-2">Weekday: 8:30 AM - 7:00 PM</li>
+                        <li class="nav-item mb-2">Weekend: 10:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 mb-3 d-flex justify-content-end">
+                    <ul class="list-unstyled d-flex gap-2 m-4">
+                        <li><a href="#"><img src="icons/instagram.svg" alt="Instagram logo" width="28" height="auto"></a></li>
+                        <li><a href="#"><img src="icons/facebook.svg" alt="Facebook logo" width="28" height="auto"></a></li>
+                    </ul>
+                </div> 
+            </div>
+            <div class="row border-top border-primary border-3 justify-content-between">
+                <div class="col-6 col-md-auto">
+                     <span>&copy; 2026 Di Rienzo. All rights reserved.</span>
+                </div>
+                <div class="col-6 col-md-auto text-end">
+                    <span>Privacy Policy | Terms of Service | Site Credits</span>
+                </div> 
+            </div>
+         </div>   
+    </footer>
 
 </body>
