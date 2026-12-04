@@ -48,7 +48,15 @@
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
+}
 
+#hero-about {
+    height: 600px;
+    background-color:var(--bs-light);
+    background-image: url(../images/about-hero-lg-1x-2629.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 }
 
 h1 {
