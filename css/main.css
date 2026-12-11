@@ -6,8 +6,8 @@
     --bs-primary-rgb: 43, 43, 43;
     --bs-bg-primary: #2B2B2B;
     --bs-bg-primary-rgb: 43, 43, 43;
-    --bs-secondary: #B98831;
-    --bs-secondary-rgb: 185, 136, 49; 
+    --bs-secondary: #E8C273;
+    --bs-secondary-rgb: 232, 194, 115; 
     --bs-light: #F8F4D7;
     --bs-light-rgb: 248, 244, 215;
     --bs-dark: #2b2b2b;
@@ -16,7 +16,7 @@
     --bs-body-tertiary: #2b2b2b;
     --bs-body-tertiary-rgb:43, 43, 43;
     --bs-green: #237447;
-    --bs-green-rgb: rgb(35, 116, 71);
+    --bs-green-rgb: 35, 116, 71;
     --bs-red: #D7263D;
 
 }
@@ -26,23 +26,39 @@
     box-sizing: border-box;
 }
 
-.btn{
+.btn-primary {
     background-color: var(--bs-green);
     border: none; 
     color:var(--bs-light);
+    --bs-btn-hover-bg: var(--bs-green);
+    --bs-btn-hover-color: var(--bs-light);
+    --bs-btn-active-bg: none;
+    --bs-btn-active-border-color: none;
+    --bs-btn-active-color: var(--bs-light);
+    --bs-btn-active-bg:var(--bs-green);
 }
 
-#hero-main {
-    height: 600px;
+.btn-nav {
+    background-color: var(--bs-secondary);
+    color: var(--bs-dark);
+    --bs-btn-hover-bg: var(--bs-green);
+    --bs-btn-hover-color: var(--bs-light);
+    --bs-btn-active-color:var(--bs-dark);
+    --bs-btn-active-bg: var(--bs-secondary);
+}
+
+
+/* #hero-main {
+    min-height: 600px;
     background-color:var(--bs-light);
     background-image: url(../images/home-hero-lg-1x-1921.webp);
     background-repeat: no-repeat;
     background-position: center;
-    background-size: cover;
-}
+    background-size: cover; */
+/* } */
 
 #hero-menu {
-    height: 600px;
+    min-height: 600px;
     background-color:var(--bs-light);
     background-image: url(../images/menu-hero-lg-1x-1921.webp);
     background-repeat: no-repeat;
@@ -51,7 +67,7 @@
 }
 
 #hero-about {
-    height: 600px;
+    min-height: 600px;
     background-color:var(--bs-light);
     background-image: url(../images/about-hero-lg-1x-2629.webp);
     background-repeat: no-repeat;
@@ -61,29 +77,153 @@
 
 h1 {
   font-family: "santelia-rough-two", serif;
-  color: #B98831;
+  color: #E8C273;
 }
 
 h2 {
     font-family: "open-sans", sans-serif;
-    color: #B98831;
+    color: #E8C273;
 }
 
 h3 {
     font-family: "open-sans", sans-serif;
-    color: #B98831;
+    color: #E8C273;
 }
 
 body {
     font-family: "Open Sans", sans-serif;
 }
 
-.border-primary {
-    border: solid; 
-    border-top-color: var(--bs-green);
+
+.border-top {
+    border-color: #237447 !important;
     
-}
+  
+
+
+} 
 
 .info-links a:hover {
-   color: inherit;
+   color: var(--bs-light);
 }
+
+.link-underline:hover {
+color: var(--bs-light);
+text-decoration-color: rgba(var(--bs-light), var(--bs-link-underline-opacity, 0))!important;
+}
+
+
+
+/* Hover.css */
+
+.hvr-radial-out {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  position: relative;
+  overflow: hidden;
+  background: var(--bs-secondary);
+  -webkit-transition-property: color;
+  transition-property: color;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+}
+
+.hvr-radial-out:before {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--bs-green);
+  border-radius: 100%;
+  -webkit-transform: scale(0);
+  transform: scale(0);
+  -webkit-transition-property: transform;
+  transition-property: transform;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-timing-function: ease-out;
+  transition-timing-function: ease-out;
+}
+
+.hvr-radial-out:hover, .hvr-radial-out:focus, .hvr-radial-out:active {
+  color: var(--bs-light);
+}
+
+.hvr-radial-out:hover:before, .hvr-radial-out:focus:before, .hvr-radial-out:active:before {
+  -webkit-transform: scale(2);
+  transform: scale(2);
+}
+
+.hvr-fade {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  overflow: hidden;
+  -webkit-transition-duration: 0.2s;
+  transition-duration: 0.2s;
+  -webkit-transition-property: color, background-color;
+  transition-property: color, background-color;
+}
+.hvr-fade:hover, .hvr-fade:focus, .hvr-fade:active {
+  background-color: var(--bs-secondary);
+  color: var(--bs-bg-primary);
+}
+
+.hvr-float {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: transform;
+  transition-property: transform;
+  -webkit-transition-timing-function: ease-out;
+  transition-timing-function: ease-out;
+}
+
+.hvr-float:hover, .hvr-float:focus, .hvr-float:active {
+  -webkit-transform: translateY(-8px);
+  transform: translateY(-8px);
+}
+
+
+
+
+
+.hero {
+  position: relative;
+}
+
+/* Makes the image stretch to fill the full width and height of the container */
+/* display: block removes the small gap that appears below inline images by default */
+/* object-fit: cover scales the image to fill the container without stretching or distorting */
+/* This mimics the behaviour of CSS background-size: cover */
+.hero img {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  object-fit: cover;
+}
+
+/* Lifts the text out of the normal document flow and places it on top of the image */
+/* position: absolute is relative to .hero, which has position: relative */
+/* top: 50% and left: 50% move the top-left corner of the element to the centre of .hero */
+/* transform: translate(-50%, -50%) then shifts the element back by half its own width and height */
+/* The result is the text block is perfectly centred both horizontally and vertically */
+.hero__text {
+  position: absolute;
+  top: 20%;
+  left: 15%;
+}
+
+
+
