@@ -199,25 +199,6 @@ text-decoration-color: rgba(var(--bs-light), var(--bs-link-underline-opacity, 0)
 }
 
 
-@media (min-width: 800px) {
-  .menu-cards {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media (min-width: 1200px) {
-  .menu-cards {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
-}
-
-@media (min-width: 1400px) {
-  .menu-cards {
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-  }
-}
-
-
 
 
 
